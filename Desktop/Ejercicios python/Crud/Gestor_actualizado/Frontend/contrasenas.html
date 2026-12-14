@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contraseñas - Gestor de contraseñas</title>
+    <link rel="icon" href="imagenes/logosena.png">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="shell">
+        <aside class="sidebar" id="sidebar"></aside>
+        <div class="principal">
+            <header class="topbar" id="topbar"></header>
+            <main class="contenido">
+                <section class="tarjeta">
+                    <div class="barra">
+                        <div class="buscador">
+                            <div class="caja">
+                                <span id="icoBuscar"></span>
+                                <input type="search" id="buscar" placeholder="Buscar por plataforma o usuario...">
+                            </div>
+                            <select id="filtroUsuario">
+                                <option value="">Todos los propietarios</option>
+                            </select>
+                        </div>
+                        <button class="btn btn-primario" id="btnNuevo"></button>
+                    </div>
+                    <div class="tabla-wrap">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Plataforma</th>
+                                    <th>Usuario</th>
+                                    <th>Contraseña</th>
+                                    <th>Propietario</th>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                            <tbody id="filas"></tbody>
+                        </table>
+                    </div>
+                </section>
+            </main>
+        </div>
+    </div>
+
+    <!-- Formulario de registro / edición -->
+    <dialog id="dlgBaul">
+        <form id="formBaul" novalidate>
+            <h2 id="tituloForm">Nueva contraseña</h2>
+
+            <div class="campo">
+                <label for="id_usuario">Propietario</label>
+                <select id="id_usuario">
+                    <option value="">Selecciona un usuario...</option>
+                </select>
+                <span class="error" data-error="id_usuario"></span>
+            </div>
+
+            <div class="campo">
+                <label for="plataforma">Plataforma</label>
+                <input id="plataforma" maxlength="80" placeholder="Ej: GitHub" autocomplete="off">
+                <span class="error" data-error="plataforma"></span>
+            </div>
+
+            <div class="campo">
+                <label for="usuario">Usuario</label>
+                <input id="usuario" maxlength="80" placeholder="Usuario o correo de la cuenta" autocomplete="off">
+                <span class="error" data-error="usuario"></span>
+            </div>
+
+            <div class="campo">
+                <label for="clave">Clave</label>
+                <div class="con-boton">
+                    <input id="clave" type="password" maxlength="64" autocomplete="new-password">
+                    <button type="button" class="btn-icono" id="verClave" aria-label="Mostrar clave"></button>
+                </div>
+                <span class="error" data-error="clave"></span>
+            </div>
+
+            <div class="dlg-pie">
+                <button type="button" class="btn btn-borde" id="btnCancelar">Cancelar</button>
+                <button type="submit" class="btn btn-primario" id="btnGuardar">Guardar</button>
+            </div>
+        </form>
+    </dialog>
+
+    <script src="js/config.js"></script>
+    <script src="js/icons.js"></script>
+    <script src="js/validators.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/contrasenas.js"></script>
+</body>
+</html>

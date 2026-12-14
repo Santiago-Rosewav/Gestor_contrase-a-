@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Gestor de contraseñas</title>
+    <link rel="icon" href="imagenes/logosena.png">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <div class="shell">
+        <aside class="sidebar" id="sidebar"></aside>
+        <div class="principal">
+            <header class="topbar" id="topbar"></header>
+            <main class="contenido">
+                <section class="rejilla-2">
+                    <a class="tarjeta modulo" href="contrasenas.html">
+                        <div class="insignia" id="icoClaves"></div>
+                        <h2>Módulo de contraseñas</h2>
+                        <div class="cifra" id="totalClaves">–</div>
+                        <p>Consulta, registra, edita y elimina las claves del baúl. Se guardan cifradas y aquí se muestran legibles.</p>
+                    </a>
+                    <a class="tarjeta modulo" href="usuarios.html">
+                        <div class="insignia" id="icoUsuarios"></div>
+                        <h2>Módulo de usuarios</h2>
+                        <div class="cifra" id="totalUsuarios">–</div>
+                        <p>Registra nuevos usuarios y revisa cuántas claves tiene guardadas cada uno.</p>
+                    </a>
+                </section>
+                <section class="tarjeta">
+                    <h2>¿Cómo empezar?</h2>
+                    <ol class="pasos">
+                        <li>Entra a <strong>Usuarios</strong> y registra al propietario de las claves.</li>
+                        <li>Ve a <strong>Contraseñas</strong> y pulsa «Nueva contraseña».</li>
+                        <li>Usa el ojo para ver la clave y el icono de copiar para llevarla al portapapeles.</li>
+                    </ol>
+                </section>
+            </main>
+        </div>
+    </div>
+    <script src="js/config.js"></script>
+    <script src="js/icons.js"></script>
+    <script src="js/validators.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/inicio.js"></script>
+</body>
+</html>
